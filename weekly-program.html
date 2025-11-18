@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامجك الأسبوعي - FitFlow</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tajawal", sans-serif;
+            background: #f2f4f5;
+        }
+
+        .include-frame {
+            width: 100%;
+            border: none;
+            height: 120px;
+        }
+
+        .footer-frame {
+            height: 260px;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 36px;
+            font-weight: 700;
+            color: #212121;
+        }
+
+        .sub-text {
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 50px;
+        }
+
+        /* البطاقات */
+        .week-container {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .day-card {
+            background: #fff;
+            padding: 35px 25px;
+            border-radius: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+            border: 1px solid #e5e5e5;
+        }
+
+        .day-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.09);
+            border-color: #00c37a;
+        }
+
+        .day-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #00c37a;
+            margin-bottom: 10px;
+        }
+
+        .muscle {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        .desc {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* زر للصفحة التالية */
+        .bottom-btn {
+            margin: 60px auto;
+            display: block;
+            width: 260px;
+            text-align: center;
+            padding: 15px;
+            background: #00c37a;
+            color: #fff;
+            border-radius: 12px;
+            font-size: 20px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .bottom-btn:hover {
+            background: #009b5f;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <iframe src="components/header.html" class="include-frame"></iframe>
+
+    <!-- العنوان -->
+    <h1 class="page-title">برنامجك الأسبوعي</h1>
+    <p class="sub-text">هذه هي خطة الأسبوع الخاصة بك بناءً على بياناتك.</p>
+
+    <!-- الأيام -->
+    <div class="week-container">
+
+        <!-- يوم 1 -->
+        <div class="day-card" onclick="location.href='day-class.html'">
+            <div class="day-name">اليوم الأول</div>
+            <div class="muscle">صدر</div>
+            <p class="desc">تمارين مركّزة للصدر لتحسين القوة والشكل العام.</p>
+        </div>
+
+        <!-- يوم 2 -->
+        <div class="day-card" onclick="location.href='day-class.html'">
+            <div class="day-name">اليوم الثاني</div>
+            <div class="muscle">ظهر</div>
+            <p class="desc">تمارين تستهدف الظهر بالكامل لتعزيز القوة والاستقامة.</p>
+        </div>
+
+        <!-- يوم 3 -->
+        <div class="day-card" onclick="location.href='day-class.html'">
+            <div class="day-name">اليوم الثالث</div>
+            <div class="muscle">أكتاف</div>
+            <p class="desc">برنامج احترافي لزيادة عرض الكتف وثباته.</p>
+        </div>
+
+        <!-- يوم 4 -->
+        <div class="day-card" onclick="location.href='day-class.html'">
+            <div class="day-name">اليوم الرابع</div>
+            <div class="muscle">ذراع</div>
+            <p class="desc">تمارين مركزة للبعض والكلس والباقي.</p>
+        </div>
+
+        <!-- يوم 5 -->
+        <div class="day-card" onclick="location.href='day-class.html'">
+            <div class="day-name">اليوم الخامس</div>
+            <div class="muscle">رجل</div>
+            <p class="desc">تمارين الرجل الكاملة للقوة والثبات.</p>
+        </div>
+
+    </div>
+
+    <!-- زر اختياري إذا تبغى ينتقل لصفحة التمرين مباشرة (مو ضروري) -->
+    <a href="day-class.html" class="bottom-btn">ابدأ أول يوم</a>
+
+    <!-- الفوتر -->
+    <iframe src="components/footer.html" class="footer-frame"></iframe>
+
+</body>
+
+</html>

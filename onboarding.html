@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلوماتك الأساسية - FitFlow</title>
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tajawal", sans-serif;
+            background: #f5f7f8;
+        }
+
+        .include-frame {
+            width: 100%;
+            border: none;
+            height: 120px;
+        }
+
+        .footer-frame {
+            height: 260px;
+        }
+
+        /* العنوان */
+        .page-title {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 34px;
+            font-weight: 700;
+            color: #222;
+        }
+
+        .sub-text {
+            text-align: center;
+            color: #555;
+            font-size: 18px;
+            margin-bottom: 50px;
+        }
+
+        /* الفورم */
+        .form-container {
+            width: 85%;
+            max-width: 650px;
+            background: #fff;
+            margin: auto;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-size: 17px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px 15px;
+            font-size: 16px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            outline: none;
+            transition: 0.3s;
+            background: #fafafa;
+        }
+
+        input:focus, select:focus {
+            border-color: #00c37a;
+            background: #fff;
+        }
+
+        /* الزر */
+        .next-btn {
+            margin-top: 25px;
+            width: 100%;
+            padding: 15px;
+            background: #00c37a;
+            border-radius: 10px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 700;
+            text-align: center;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .next-btn:hover {
+            background: #009b5f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <iframe src="components/header.html" class="include-frame"></iframe>
+
+    <!-- العنوان -->
+    <h1 class="page-title">معلوماتك الأساسية</h1>
+    <p class="sub-text">عبّ بياناتك عشان نجهّز برنامجك الأسبوعي.</p>
+
+    <!-- الفورم -->
+    <div class="form-container">
+
+        <div class="form-group">
+            <label>وزنك الحالي (كجم)</label>
+            <input type="number" placeholder="مثال: 72">
+        </div>
+
+        <div class="form-group">
+            <label>طولك (سم)</label>
+            <input type="number" placeholder="مثال: 175">
+        </div>
+
+        <div class="form-group">
+            <label>هدفك الرئيسي</label>
+            <select>
+                <option>اختر هدفك</option>
+                <option>تنحيف</option>
+                <option>زيادة عضل</option>
+                <option>رشاقة ولياقة</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>مستوى خبرتك في التمرين</label>
+            <select>
+                <option>اختر المستوى</option>
+                <option>مبتدئ</option>
+                <option>متوسط</option>
+                <option>متقدم</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>النشاط اليومي</label>
+            <select>
+                <option>اختر مستوى النشاط</option>
+                <option>منخفض</option>
+                <option>متوسط</option>
+                <option>عالٍ</option>
+            </select>
+        </div>
+
+        <!-- زر الانتقال للبرنامج الأسبوعي -->
+        <a href="weekly-program.html" class="next-btn">التالي</a>
+    </div>
+
+    <!-- الفوتر -->
+    <iframe src="components/footer.html" class="footer-frame"></iframe>
+
+</body>
+
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختيار عدد أيام التمرين - FitFlow</title>
+
+    <!-- الخط -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tajawal", sans-serif;
+            background: #f5f7f8;
+        }
+
+        .include-frame {
+            width: 100%;
+            border: none;
+            height: 120px;
+        }
+
+        .footer-frame {
+            height: 260px;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 34px;
+            font-weight: 700;
+            color: #222;
+        }
+
+        .sub-text {
+            text-align: center;
+            color: #555;
+            font-size: 18px;
+            margin-bottom: 50px;
+        }
+
+        .plans-container {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .plan-card {
+            background: #fff;
+            padding: 40px 25px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+            border-color: #00c37a;
+        }
+
+        .plan-number {
+            font-size: 60px;
+            font-weight: 700;
+            color: #00c37a;
+            margin-bottom: 10px;
+        }
+
+        .plan-days {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .plan-desc {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .select-btn {
+            margin-top: 20px;
+            display: inline-block;
+            padding: 12px 25px;
+            background: #00c37a;
+            color: #fff;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .select-btn:hover {
+            background: #009b5f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <iframe src="components/header.html" class="include-frame"></iframe>
+
+    <!-- العنوان -->
+    <h1 class="page-title">اختر عدد أيام التمرين الأسبوعية</h1>
+    <p class="sub-text">اختر الخطة المناسبة لك… والمنصة تسوي لك جدول أسبوعي جاهز.</p>
+
+    <!-- البطاقات -->
+    <div class="plans-container">
+
+        <!-- 3 أيام -->
+        <div class="plan-card" onclick="location.href='onboarding.html'">
+            <div class="plan-number">3</div>
+            <div class="plan-days">أيام في الأسبوع</div>
+            <p class="plan-desc">
+                مناسب للمبتدئين واللي ما عنده وقت كثير.  
+                برنامج بسيط وموزع على كامل الجسم.
+            </p>
+
+            <a href="onboarding.html" class="select-btn">اختيار الخطة</a>
+        </div>
+
+        <!-- 4 أيام -->
+        <div class="plan-card" onclick="location.href='onboarding.html'">
+            <div class="plan-number">4</div>
+            <div class="plan-days">أيام في الأسبوع</div>
+            <p class="plan-desc">
+                خطة متوازنة، توزيع مريح بين الجزء العلوي والسفلي.
+            </p>
+
+            <a href="onboarding.html" class="select-btn">اختيار الخطة</a>
+        </div>
+
+        <!-- 5 أيام -->
+        <div class="plan-card" onclick="location.href='onboarding.html'">
+            <div class="plan-number">5</div>
+            <div class="plan-days">أيام في الأسبوع</div>
+            <p class="plan-desc">
+                أفضل خطة للنتائج السريعة.  
+                تمارين عضلية يومية مخصصة لكل يوم.
+            </p>
+
+            <a href="onboarding.html" class="select-btn">اختيار الخطة</a>
+        </div>
+
+    </div>
+
+    <!-- الفوتر -->
+    <iframe src="components/footer.html" class="footer-frame"></iframe>
+
+</body>
+
+</html>

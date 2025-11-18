@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل التمرين - FitFlow</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tajawal", sans-serif;
+            background: #f4f5f7;
+        }
+
+        .include-frame {
+            width: 100%;
+            border: none;
+            height: 120px;
+        }
+
+        .footer-frame {
+            height: 260px;
+        }
+
+        /* المحتوى */
+        .content-box {
+            width: 90%;
+            max-width: 850px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+        }
+
+        .exercise-title {
+            font-size: 30px;
+            font-weight: 800;
+            color: #00c37a;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* الفيديو الوهمي */
+        .video-box {
+            width: 100%;
+            height: 350px;
+            background: #ddd;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            position: relative;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .video-placeholder {
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+            background-image: url('assets/images/video-placeholder.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .section-text {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        ul {
+            margin-top: 10px;
+        }
+
+        li {
+            font-size: 16px;
+            color: #444;
+            margin-bottom: 6px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <iframe src="components/header.html" class="include-frame"></iframe>
+
+    <div class="content-box">
+
+        <h1 class="exercise-title">تمرين الضغط (Push Ups)</h1>
+
+        <!-- فيديو وهمي -->
+        <div class="video-box">
+            <div class="video-placeholder"></div>
+        </div>
+
+        <!-- وصف التمرين -->
+        <div class="section-title">وصف التمرين</div>
+        <p class="section-text">
+            تمرين الضغط من أفضل التمارين لتقوية عضلات الصدر والكتف والترايسيبس، 
+            ويُناسب جميع المستويات ويمكن تعديله ليصبح أسهل أو أصعب.
+        </p>
+
+        <!-- الأخطاء -->
+        <div class="section-title">الأخطاء الشائعة</div>
+        <ul>
+            <li>رفع المؤخرة أكثر من اللازم.</li>
+            <li>إنزال الصدر بسرعة بدون تحكّم.</li>
+            <li>فتح اليدين بشكل مبالغ فيه.</li>
+        </ul>
+
+        <!-- نصائح المدرب -->
+        <div class="section-title">نصائح المدرب</div>
+        <ul>
+            <li>حافظ على استقامة الظهر.</li>
+            <li>انزل ببطء واطلع بقوة.</li>
+            <li>تنفّس بشكل طبيعي طوال التمرين.</li>
+        </ul>
+
+    </div>
+
+    <!-- الفوتر -->
+    <iframe src="components/footer.html" class="footer-frame"></iframe>
+
+</body>
+
+</html>

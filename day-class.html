@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تمارين اليوم - FitFlow</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tajawal", sans-serif;
+            background: #f4f5f7;
+        }
+
+        .include-frame {
+            width: 100%;
+            border: none;
+            height: 120px;
+        }
+
+        .footer-frame {
+            height: 260px;
+        }
+
+        /* العنوان */
+        .day-header {
+            text-align: center;
+            margin-top: 45px;
+        }
+
+        .day-header h1 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #00c37a;
+            margin-bottom: 8px;
+        }
+
+        .day-header p {
+            color: #666;
+            font-size: 18px;
+        }
+
+        /* حاوية المهام */
+        .tasks-container {
+            width: 90%;
+            max-width: 850px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 35px;
+            border-radius: 22px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+        }
+
+        .task-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 20px;
+            background: #fafafa;
+            border-radius: 14px;
+            margin-bottom: 15px;
+            border: 1px solid #e4e4e4;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .task-box:hover {
+            background: #f0fdf7;
+            border-color: #00c37a;
+            transform: translateY(-3px);
+        }
+
+        .task-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .task-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #222;
+        }
+
+        .task-desc {
+            font-size: 15px;
+            color: #777;
+        }
+
+        .task-btn {
+            padding: 10px 18px;
+            border-radius: 10px;
+            background: #ddd;
+            color: #444;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .task-btn:hover {
+            background: #ccc;
+        }
+
+        /* زر تم عند الإنجاز */
+        .task-done {
+            background: #00c37a !important;
+            color: #fff !important;
+        }
+
+        /* صندوق الوصف العام */
+        .details-box {
+            width: 90%;
+            max-width: 850px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+        }
+
+        .details-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #00c37a;
+            margin-bottom: 12px;
+        }
+
+        .details-text {
+            font-size: 16px;
+            line-height: 1.85;
+            color: #444;
+        }
+    </style>
+
+    <script>
+        function toggleTask(event, btn) {
+            event.stopPropagation(); // يمنع فتح صفحة التمرين عند الضغط على "تم"
+            btn.classList.toggle("task-done");
+            btn.textContent = btn.classList.contains("task-done") ? "✓ تم" : "تم";
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <iframe src="components/header.html" class="include-frame"></iframe>
+
+    <!-- عنوان اليوم -->
+    <div class="day-header">
+        <h1>تمارين الصدر</h1>
+        <p>اليوم الأول من برنامجك الأسبوعي</p>
+    </div>
+
+    <!-- المهام -->
+    <div class="tasks-container">
+
+        <div class="task-box" onclick="location.href='exercise-details.html'">
+            <div class="task-info">
+                <div class="task-title">تمرين الضغط</div>
+                <div class="task-desc">3 مجموعات × 12 تكرار</div>
+            </div>
+            <button class="task-btn" onclick="toggleTask(event, this)">تم</button>
+        </div>
+
+        <div class="task-box" onclick="location.href='exercise-details.html'">
+            <div class="task-info">
+                <div class="task-title">دمبل فلات</div>
+                <div class="task-desc">3 مجموعات × 10 تكرار</div>
+            </div>
+            <button class="task-btn" onclick="toggleTask(event, this)">تم</button>
+        </div>
+
+        <div class="task-box" onclick="location.href='exercise-details.html'">
+            <div class="task-info">
+                <div class="task-title">تمرين فتحات دمبل</div>
+                <div class="task-desc">3 مجموعات × 15 تكرار</div>
+            </div>
+            <button class="task-btn" onclick="toggleTask(event, this)">تم</button>
+        </div>
+
+        <div class="task-box" onclick="location.href='exercise-details.html'">
+            <div class="task-info">
+                <div class="task-title">كابل كروس</div>
+                <div class="task-desc">4 مجموعات × 12 تكرار</div>
+            </div>
+            <button class="task-btn" onclick="toggleTask(event, this)">تم</button>
+        </div>
+
+    </div>
+
+    <!-- وصف عام -->
+    <div class="details-box">
+        <div class="details-title">وصف عام لتمارين اليوم</div>
+        <p class="details-text">
+            تمارين هذا اليوم مصممة لتقوية عضلة الصدر وزيادة حجمها مع تحسين التحكم والاستقرار.  
+            يُفضّل أداء كل مجموعة ببطء مع التركيز على جودة الحركة، وليس فقط عدد التكرارات.  
+            إذا شعرت أن التمرين أصبح سهلًا جدًا، ارفع الوزن تدريجيًا بنسبة بسيطة.
+        </p>
+    </div>
+
+    <!-- الفوتر -->
+    <iframe src="components/footer.html" class="footer-frame"></iframe>
+
+</body>
+
+</html>
